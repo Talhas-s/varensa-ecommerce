@@ -1,0 +1,15 @@
+# Dizin listelemeyi ve tüm dış HTTP erişimini kapat
+Options -Indexes
+
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+
+# Bu klasörde herhangi bir betiğin çalışmasını engelle
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>

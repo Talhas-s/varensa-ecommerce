@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /storage/
+Disallow: /api/
+Disallow: /sepet
+Disallow: /odeme
+Disallow: /hesabim
+Disallow: /siparislerim
+Disallow: /favoriler
+Disallow: /favori-islem
+Disallow: /giris
+Disallow: /kayit
+Disallow: /fatura
+Disallow: /cikis
+
+Sitemap: https://varensa.gt.tc/sitemap.php

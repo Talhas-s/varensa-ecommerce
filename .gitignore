@@ -1,0 +1,24 @@
+# Hassas yapılandırma (örnekleri: config/config.example.php, config/mail.example.php)
+/config/config.php
+/config/mail.php
+.env
+.env.*
+
+# Yerel loglar ve çalışma zamanı verileri
+/storage/mail-logs/*.html
+/storage/mail-locks/*
+/storage/throttle/*
+*.log
+
+# Veritabanı yedekleri (temiz şema: database/varensa_schema.sql)
+*.sql
+!/database/varensa_schema.sql
+
+# Arşivler, editör ve işletim sistemi dosyaları
+*.zip
+*.rar
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
