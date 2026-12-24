@@ -4,7 +4,7 @@
 
 **Lüks designer & niş parfüm e-ticaret platformu — özel admin paneli, koku akor sistemi ve AJAX sepet ile PHP 8, MySQL & Vanilla JS kullanılarak sıfırdan geliştirildi.**
 
-[![Canlı Demo](https://img.shields.io/badge/Canl%C4%B1_Demo-varensa.gt.tc-C9A227?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varensa.gt.tc)
+[![Canlı Demo](https://img.shields.io/badge/Canl%C4%B1_Demo-varensa.gt.tc-C9A227?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://varensa.gt.tc](https://varensa.talhasehidoglu.com/))
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
